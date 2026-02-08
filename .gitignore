@@ -39,3 +39,8 @@ Thumbs.db
 *.tmp
 *.swp
 
+
+
+# Eclipse workspace metadata
+.metadata/
+
